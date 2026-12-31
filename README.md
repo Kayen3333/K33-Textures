@@ -1,17 +1,17 @@
 # K33 Textures
 
-One resource pack for all my Minecraft datapacks: Kayen's Lucky Blocks, K33 ForgeCraft and SpellCraft.
+One resource pack for all my Minecraft datapacks: Kayen's Lucky Blocks, K33 ForgeCraft and K33 SpellCraft.
 
 **[Download the newest version](https://github.com/Kayen3333/K33-Textures/releases/latest/download/K33_Textures.zip)**
 
-This link always gives you the newest version. K33 ForgeCraft and K33 ForgeCraft Extended need this pack.
+This link always gives you the newest version. K33 ForgeCraft, K33 ForgeCraft Extended and K33 SpellCraft need this pack.
 
 It works with any of my datapacks alone or with all together. It changes no vanilla textures, so you can combine it with your favourite texture pack.
 
 ## New in 3.1
 
 - All textures and models of K33 ForgeCraft Extended
-- All textures and models of K33 SpellCraft 1.0. The datapack follows later
+- All textures and models of K33 SpellCraft 1.0
 
 ## New in 3.0
 
@@ -29,6 +29,7 @@ Minecraft Java Edition 26.4.1.
 
 - [K33 ForgeCraft](https://github.com/Kayen3333/K33-ForgeCraft)
 - [K33 ForgeCraft Extended](https://github.com/Kayen3333/K33-ForgeCraft-Extended)
+- [K33 SpellCraft](https://github.com/Kayen3333/K33-SpellCraft)
 
 ## Credits
 
